@@ -1,0 +1,10 @@
+# Generated data files
+cleaned.csv
+Life Expectancy Data.csv
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
